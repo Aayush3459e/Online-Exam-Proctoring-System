@@ -1,0 +1,5 @@
+"""this file will contain the configuration"""
+
+SKIP_FRAMES = 2
+
+mp_face_model = "model/face_landmarker.task"
